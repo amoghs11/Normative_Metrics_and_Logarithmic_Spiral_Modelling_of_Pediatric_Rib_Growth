@@ -1,1 +1,1 @@
-# Normative_Metrics_and_Logarithmic_Spiral_Modelling_of_Pediatric_Rib_Growth
+# Metrics_and_Logarithmic_Spiral_Modelling_of_Pediatric_Rib_Growth
